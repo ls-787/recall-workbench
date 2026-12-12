@@ -1,0 +1,100 @@
+{
+  "answerable": 470,
+  "by_type_at_5": {
+    "knowledge-update": {
+      "complete": 70,
+      "hit": 72,
+      "queries": 72
+    },
+    "multi-session": {
+      "complete": 81,
+      "hit": 117,
+      "queries": 121
+    },
+    "single-session-assistant": {
+      "complete": 55,
+      "hit": 55,
+      "queries": 56
+    },
+    "single-session-preference": {
+      "complete": 24,
+      "hit": 24,
+      "queries": 30
+    },
+    "single-session-user": {
+      "complete": 64,
+      "hit": 64,
+      "queries": 64
+    },
+    "temporal-reasoning": {
+      "complete": 99,
+      "hit": 120,
+      "queries": 127
+    }
+  },
+  "cutoffs": {
+    "1": {
+      "complete": 141,
+      "hit": 409,
+      "missing_after_hit": 268,
+      "mrr": 0.870213,
+      "multi": 300,
+      "multi_complete": 0,
+      "multi_with_hit": 268,
+      "recall": 0.557624
+    },
+    "10": {
+      "complete": 423,
+      "hit": 460,
+      "missing_after_hit": 37,
+      "mrr": 0.909311,
+      "multi": 300,
+      "multi_complete": 259,
+      "multi_with_hit": 296,
+      "recall": 0.946667
+    },
+    "20": {
+      "complete": 447,
+      "hit": 468,
+      "missing_after_hit": 21,
+      "mrr": 0.91051,
+      "multi": 300,
+      "multi_complete": 279,
+      "multi_with_hit": 300,
+      "recall": 0.977376
+    },
+    "3": {
+      "complete": 362,
+      "hit": 443,
+      "missing_after_hit": 81,
+      "mrr": 0.902482,
+      "multi": 300,
+      "multi_complete": 206,
+      "multi_with_hit": 287,
+      "recall": 0.862837
+    },
+    "5": {
+      "complete": 393,
+      "hit": 452,
+      "missing_after_hit": 59,
+      "mrr": 0.906844,
+      "multi": 300,
+      "multi_complete": 232,
+      "multi_with_hit": 291,
+      "recall": 0.911915
+    }
+  },
+  "disagreements": 0,
+  "excluded": 30,
+  "metric_checks": 7050,
+  "original_queries": 500,
+  "queries_with_repeat": 12,
+  "sha256": "d6f21ea9d60a0d56f34a05b609c79c88a451d2ae03597821ea3d5a9678c3a442",
+  "synthetic_independence": {
+    "blocked_by_independence": 236,
+    "disagreements": 0,
+    "graphs": 700,
+    "reusable_complete": 369,
+    "seed": 407
+  }
+}

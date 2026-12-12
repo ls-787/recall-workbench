@@ -1,0 +1,25 @@
+[
+  {
+    "question_id": "move",
+    "question_type": "multi-session",
+    "answer_session_ids": [
+      "memo",
+      "calendar"
+    ],
+    "haystack_session_ids": [
+      "memo",
+      "calendar",
+      "faq"
+    ]
+  },
+  {
+    "question_id": "other_abs",
+    "question_type": "single-session-user",
+    "answer_session_ids": [
+      "unknown"
+    ],
+    "haystack_session_ids": [
+      "unknown"
+    ]
+  }
+]

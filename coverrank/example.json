@@ -1,0 +1,58 @@
+{
+  "k": 2,
+  "queries": [
+    {
+      "id": "move-date",
+      "needs": {
+        "announcement": [
+          "summary",
+          "copy"
+        ],
+        "confirmation": [
+          "summary",
+          "calendar"
+        ]
+      },
+      "ranked": [
+        "summary",
+        "copy",
+        "calendar"
+      ],
+      "lineage": {
+        "copy": "memo",
+        "summary": "memo"
+      }
+    },
+    {
+      "id": "assigned-desk",
+      "needs": {
+        "booking": [
+          "desk"
+        ],
+        "correction": [
+          "ticket"
+        ]
+      },
+      "ranked": [
+        "ticket",
+        "desk"
+      ]
+    },
+    {
+      "id": "return-policy",
+      "needs": {
+        "promise": [
+          "return"
+        ],
+        "exception": [
+          "exception"
+        ]
+      },
+      "ranked": [
+        "return",
+        "return",
+        "misc"
+      ]
+    }
+  ]
+}
