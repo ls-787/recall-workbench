@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ls787-stageimpact"
+version = "0.2.0"
+description = "Identify where retrieval loses evidence and explain combined changes across a complete set of logged pipeline ablations."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {file = "LICENSE"}
+authors = [{name = "ls-787"}]
+dependencies = []
+
+[project.urls]
+Source = "https://github.com/ls-787/recall-workbench/tree/main/stageimpact"
+Issues = "https://github.com/ls-787/recall-workbench/issues"
+
+[project.scripts]
+stageimpact = "stageimpact:_entry"
+
+[tool.setuptools]
+py-modules = ["stageimpact"]
+
+[tool.setuptools.data-files]
+"share/ls787/stageimpact" = ["example*"]

@@ -1,0 +1,10 @@
+{
+  "k": 3, "max_swaps": 2, "facets": ["date", "desk", "approval"],
+  "candidates": [
+    {"id": "memo-a", "source": "notice", "facets": ["date", "desk"]},
+    {"id": "memo-b", "source": "notice", "facets": ["desk"]},
+    {"id": "booking", "source": "calendar", "facets": ["date"]},
+    {"id": "signoff", "source": "facilities", "facets": ["approval"]},
+    {"id": "archive", "source": "history", "facets": ["desk"]}
+  ]
+}

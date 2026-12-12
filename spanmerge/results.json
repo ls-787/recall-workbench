@@ -1,0 +1,41 @@
+{
+  "changed_text_pairs": 38,
+  "different_snapshot_changed": 28,
+  "different_snapshot_pairs": 252,
+  "inventory": {
+    "blocks": 4,
+    "exact_intervals": 545,
+    "input_chars": 177529,
+    "inputs": 543,
+    "packed_chars": 151209,
+    "pair_checks": 3056,
+    "pairs": 262,
+    "repaired_offsets": 0,
+    "saved_chars": 26320,
+    "unresolved": 0
+  },
+  "keyword_probes": {
+    "exact_text_dedup_chars": 29408,
+    "k": 12,
+    "packed_chars": 44208,
+    "queries": 12,
+    "queries_saving_space": 9,
+    "total_chars": 46525,
+    "unresolved": 0
+  },
+  "pair_disagreements": 0,
+  "possible_pairs": 147153,
+  "synthetic_repeated_line": {
+    "native_starts": [
+      0,
+      0,
+      30
+    ],
+    "ordered_starts": [
+      0,
+      15,
+      30
+    ],
+    "unresolved_without_order": 2
+  }
+}

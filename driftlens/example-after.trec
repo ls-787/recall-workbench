@@ -1,0 +1,7 @@
+route Q0 n 3 0.4 build_b
+route Q0 m 1 0.9 build_b
+route Q0 o 2 0.7 build_b
+gate Q0 j 4 4 build_b
+gate Q0 i 2 7 build_b
+gate Q0 h 3 7 build_b
+gate Q0 g 1 9 build_b

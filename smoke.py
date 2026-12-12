@@ -5,13 +5,13 @@ from __future__ import annotations
 import argparse
 import json
 import os
-from pathlib import Path
 import re
 import shlex
 import shutil
 import subprocess
 import sys
 import tempfile
+from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 
@@ -78,6 +78,23 @@ def main():
                 f"Install {project.name} or use --install in a test environment"
             )
         check(project, exe)
+        # Exercise the public Python examples using only wheel imports and sample files.
+        snippets = re.findall(
+            r"^```python\n(.*?)^```",
+            (project / "README.md").read_text(encoding="utf8"),
+            re.S | re.M,
+        )
+        if not snippets:
+            raise RuntimeError(f"{project.name} has no Python example")
+        with tempfile.TemporaryDirectory() as temp:
+            wd = Path(temp)
+            for sample in project.glob("example*"):
+                shutil.copy2(sample, wd / sample.name)
+            run([sys.executable, "-I", "-B", "-c", "\n".join(snippets)], wd)
+    from test_integration import check_decisions
+
+    check_decisions(lambda slug: [shutil.which(slug)])
+    print("Installed Python examples and decision exit codes passed")
     for f in ("README.md", "README.zh-CN.md"):
         data = (HERE / f).read_text(encoding="utf-8")
         chunks = re.findall(r"^```console\n(.*?)^```", data, re.S | re.M)

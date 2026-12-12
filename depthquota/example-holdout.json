@@ -1,0 +1,8 @@
+[
+  {"id": "relocation", "group": "c", "relevant": ["move","permit","date"],
+   "runs": {"notes": ["move","permit"], "tickets": ["permit","move","date"]}},
+  {"id": "parking", "group": "d", "relevant": ["bay","expiry"],
+   "runs": {"notes": ["bay","map"], "tickets": ["bay","route","expiry"]}},
+  {"id": "renewal", "group": "e", "relevant": ["waiver"],
+   "runs": {"notes": ["change","waiver"], "tickets": ["change","review","letter"]}}
+]

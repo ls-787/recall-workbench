@@ -1,0 +1,450 @@
+{
+  "by_role": {
+    "12": {
+      "calibration": {
+        "baseline": 513,
+        "policy": 535
+      },
+      "checked": 455,
+      "holdout": {
+        "additive": {
+          "depths": {
+            "all": 3,
+            "assistant": 5,
+            "user": 4
+          },
+          "duplicate_slots": 896,
+          "fetched": 2148,
+          "recovered": 295
+        },
+        "baseline": {
+          "depths": {
+            "all": 4,
+            "assistant": 4,
+            "user": 4
+          },
+          "duplicate_slots": 992,
+          "fetched": 2148,
+          "recovered": 293
+        },
+        "policy": {
+          "depths": {
+            "all": 12,
+            "assistant": 0,
+            "user": 0
+          },
+          "duplicate_slots": 0,
+          "fetched": 2148,
+          "recovered": 308
+        },
+        "single": {
+          "depths": {
+            "all": 12,
+            "assistant": 0,
+            "user": 0
+          },
+          "duplicate_slots": 0,
+          "fetched": 2148,
+          "recovered": 308
+        }
+      },
+      "paired_queries": {
+        "lost": 3,
+        "tied": 159,
+        "won": 17
+      }
+    },
+    "3": {
+      "calibration": {
+        "baseline": 322,
+        "policy": 462
+      },
+      "checked": 20,
+      "holdout": {
+        "additive": {
+          "depths": {
+            "all": 1,
+            "assistant": 1,
+            "user": 1
+          },
+          "duplicate_slots": 273,
+          "fetched": 537,
+          "recovered": 194
+        },
+        "baseline": {
+          "depths": {
+            "all": 1,
+            "assistant": 1,
+            "user": 1
+          },
+          "duplicate_slots": 273,
+          "fetched": 537,
+          "recovered": 194
+        },
+        "policy": {
+          "depths": {
+            "all": 3,
+            "assistant": 0,
+            "user": 0
+          },
+          "duplicate_slots": 0,
+          "fetched": 537,
+          "recovered": 259
+        },
+        "single": {
+          "depths": {
+            "all": 3,
+            "assistant": 0,
+            "user": 0
+          },
+          "duplicate_slots": 0,
+          "fetched": 537,
+          "recovered": 259
+        }
+      },
+      "paired_queries": {
+        "lost": 4,
+        "tied": 110,
+        "won": 65
+      }
+    },
+    "6": {
+      "calibration": {
+        "baseline": 455,
+        "policy": 510
+      },
+      "checked": 84,
+      "holdout": {
+        "additive": {
+          "depths": {
+            "all": 2,
+            "assistant": 2,
+            "user": 2
+          },
+          "duplicate_slots": 544,
+          "fetched": 1074,
+          "recovered": 260
+        },
+        "baseline": {
+          "depths": {
+            "all": 2,
+            "assistant": 2,
+            "user": 2
+          },
+          "duplicate_slots": 544,
+          "fetched": 1074,
+          "recovered": 260
+        },
+        "policy": {
+          "depths": {
+            "all": 6,
+            "assistant": 0,
+            "user": 0
+          },
+          "duplicate_slots": 0,
+          "fetched": 1074,
+          "recovered": 291
+        },
+        "single": {
+          "depths": {
+            "all": 6,
+            "assistant": 0,
+            "user": 0
+          },
+          "duplicate_slots": 0,
+          "fetched": 1074,
+          "recovered": 291
+        }
+      },
+      "paired_queries": {
+        "lost": 3,
+        "tied": 148,
+        "won": 28
+      }
+    },
+    "9": {
+      "calibration": {
+        "baseline": 495,
+        "policy": 524
+      },
+      "checked": 220,
+      "holdout": {
+        "additive": {
+          "depths": {
+            "all": 3,
+            "assistant": 3,
+            "user": 3
+          },
+          "duplicate_slots": 758,
+          "fetched": 1611,
+          "recovered": 282
+        },
+        "baseline": {
+          "depths": {
+            "all": 3,
+            "assistant": 3,
+            "user": 3
+          },
+          "duplicate_slots": 758,
+          "fetched": 1611,
+          "recovered": 282
+        },
+        "policy": {
+          "depths": {
+            "all": 9,
+            "assistant": 0,
+            "user": 0
+          },
+          "duplicate_slots": 0,
+          "fetched": 1611,
+          "recovered": 298
+        },
+        "single": {
+          "depths": {
+            "all": 9,
+            "assistant": 0,
+            "user": 0
+          },
+          "duplicate_slots": 0,
+          "fetched": 1611,
+          "recovered": 298
+        }
+      },
+      "paired_queries": {
+        "lost": 2,
+        "tied": 162,
+        "won": 15
+      }
+    }
+  },
+  "calibration": {
+    "groups": 281,
+    "positives": 564,
+    "questions": 291
+  },
+  "excluded_abstentions": 30,
+  "filtered_replicas": {
+    "12": {
+      "calibration": {
+        "baseline": 523,
+        "policy": 526
+      },
+      "checked": 455,
+      "holdout": {
+        "additive": {
+          "depths": {
+            "A": 6,
+            "B": 3,
+            "C": 3
+          },
+          "duplicate_slots": 263,
+          "fetched": 2147,
+          "recovered": 301
+        },
+        "baseline": {
+          "depths": {
+            "A": 4,
+            "B": 4,
+            "C": 4
+          },
+          "duplicate_slots": 228,
+          "fetched": 2145,
+          "recovered": 298
+        },
+        "policy": {
+          "depths": {
+            "A": 6,
+            "B": 3,
+            "C": 3
+          },
+          "duplicate_slots": 263,
+          "fetched": 2147,
+          "recovered": 301
+        },
+        "single": {
+          "depths": {
+            "A": 12,
+            "B": 0,
+            "C": 0
+          },
+          "duplicate_slots": 0,
+          "fetched": 2148,
+          "recovered": 205
+        }
+      },
+      "paired_queries": {
+        "lost": 2,
+        "tied": 172,
+        "won": 5
+      }
+    },
+    "3": {
+      "calibration": {
+        "baseline": 379,
+        "policy": 379
+      },
+      "checked": 20,
+      "holdout": {
+        "additive": {
+          "depths": {
+            "A": 1,
+            "B": 1,
+            "C": 1
+          },
+          "duplicate_slots": 49,
+          "fetched": 537,
+          "recovered": 223
+        },
+        "baseline": {
+          "depths": {
+            "A": 1,
+            "B": 1,
+            "C": 1
+          },
+          "duplicate_slots": 49,
+          "fetched": 537,
+          "recovered": 223
+        },
+        "policy": {
+          "depths": {
+            "A": 1,
+            "B": 1,
+            "C": 1
+          },
+          "duplicate_slots": 49,
+          "fetched": 537,
+          "recovered": 223
+        },
+        "single": {
+          "depths": {
+            "A": 3,
+            "B": 0,
+            "C": 0
+          },
+          "duplicate_slots": 0,
+          "fetched": 537,
+          "recovered": 179
+        }
+      },
+      "paired_queries": {
+        "lost": 0,
+        "tied": 179,
+        "won": 0
+      }
+    },
+    "6": {
+      "calibration": {
+        "baseline": 480,
+        "policy": 480
+      },
+      "checked": 84,
+      "holdout": {
+        "additive": {
+          "depths": {
+            "A": 3,
+            "B": 2,
+            "C": 1
+          },
+          "duplicate_slots": 139,
+          "fetched": 1074,
+          "recovered": 274
+        },
+        "baseline": {
+          "depths": {
+            "A": 2,
+            "B": 2,
+            "C": 2
+          },
+          "duplicate_slots": 105,
+          "fetched": 1074,
+          "recovered": 275
+        },
+        "policy": {
+          "depths": {
+            "A": 2,
+            "B": 2,
+            "C": 2
+          },
+          "duplicate_slots": 105,
+          "fetched": 1074,
+          "recovered": 275
+        },
+        "single": {
+          "depths": {
+            "A": 6,
+            "B": 0,
+            "C": 0
+          },
+          "duplicate_slots": 0,
+          "fetched": 1074,
+          "recovered": 193
+        }
+      },
+      "paired_queries": {
+        "lost": 0,
+        "tied": 179,
+        "won": 0
+      }
+    },
+    "9": {
+      "calibration": {
+        "baseline": 506,
+        "policy": 514
+      },
+      "checked": 220,
+      "holdout": {
+        "additive": {
+          "depths": {
+            "A": 4,
+            "B": 3,
+            "C": 2
+          },
+          "duplicate_slots": 208,
+          "fetched": 1611,
+          "recovered": 294
+        },
+        "baseline": {
+          "depths": {
+            "A": 3,
+            "B": 3,
+            "C": 3
+          },
+          "duplicate_slots": 169,
+          "fetched": 1610,
+          "recovered": 292
+        },
+        "policy": {
+          "depths": {
+            "A": 4,
+            "B": 3,
+            "C": 2
+          },
+          "duplicate_slots": 208,
+          "fetched": 1611,
+          "recovered": 294
+        },
+        "single": {
+          "depths": {
+            "A": 9,
+            "B": 0,
+            "C": 0
+          },
+          "duplicate_slots": 0,
+          "fetched": 1611,
+          "recovered": 200
+        }
+      },
+      "paired_queries": {
+        "lost": 2,
+        "tied": 173,
+        "won": 4
+      }
+    }
+  },
+  "holdout": {
+    "groups": 171,
+    "positives": 326,
+    "questions": 179
+  },
+  "sha256": "d6f21ea9d60a0d56f34a05b609c79c88a451d2ae03597821ea3d5a9678c3a442"
+}

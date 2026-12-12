@@ -1,0 +1,150 @@
+{
+  "cutoffs": {
+    "1": {
+      "clean": {
+        "end_statuses": {
+          "confirmed": 34,
+          "no_pass": 32,
+          "pending": 5,
+          "regressed": 1
+        },
+        "episodes_with_relapse": 2,
+        "ever_confirmed": 35,
+        "ever_passed": 40,
+        "first_pass_after_update": 1,
+        "passes": 450,
+        "relapses": 4
+      },
+      "leading": {
+        "end_statuses": {
+          "confirmed": 34,
+          "no_pass": 32,
+          "pending": 5,
+          "regressed": 1
+        },
+        "episodes_with_relapse": 2,
+        "ever_confirmed": 35,
+        "ever_passed": 40,
+        "first_pass_after_update": 1,
+        "passes": 450,
+        "relapses": 4
+      },
+      "reference": {
+        "checks": 6736,
+        "current_hits": 450,
+        "current_mrr": 0.534442,
+        "disagreements": 0
+      },
+      "states": {
+        "current_only": 450,
+        "old_only": 342,
+        "unjudged": 50
+      }
+    },
+    "3": {
+      "clean": {
+        "end_statuses": {
+          "confirmed": 1,
+          "no_pass": 71
+        },
+        "episodes_with_relapse": 0,
+        "ever_confirmed": 1,
+        "ever_passed": 1,
+        "first_pass_after_update": 0,
+        "passes": 5,
+        "relapses": 0
+      },
+      "leading": {
+        "end_statuses": {
+          "confirmed": 34,
+          "no_pass": 32,
+          "pending": 5,
+          "regressed": 1
+        },
+        "episodes_with_relapse": 2,
+        "ever_confirmed": 35,
+        "ever_passed": 40,
+        "first_pass_after_update": 1,
+        "passes": 450,
+        "relapses": 4
+      },
+      "reference": {
+        "checks": 6736,
+        "current_hits": 803,
+        "current_mrr": 0.739311,
+        "disagreements": 0
+      },
+      "states": {
+        "current_first": 445,
+        "current_only": 5,
+        "old_first": 353,
+        "old_only": 18,
+        "unjudged": 21
+      }
+    },
+    "5": {
+      "clean": {
+        "end_statuses": {
+          "confirmed": 1,
+          "no_pass": 71
+        },
+        "episodes_with_relapse": 0,
+        "ever_confirmed": 1,
+        "ever_passed": 1,
+        "first_pass_after_update": 0,
+        "passes": 5,
+        "relapses": 0
+      },
+      "leading": {
+        "end_statuses": {
+          "confirmed": 34,
+          "no_pass": 32,
+          "pending": 5,
+          "regressed": 1
+        },
+        "episodes_with_relapse": 2,
+        "ever_confirmed": 35,
+        "ever_passed": 40,
+        "first_pass_after_update": 1,
+        "passes": 450,
+        "relapses": 4
+      },
+      "reference": {
+        "checks": 6736,
+        "current_hits": 825,
+        "current_mrr": 0.745368,
+        "disagreements": 0
+      },
+      "states": {
+        "current_first": 445,
+        "current_only": 5,
+        "old_first": 375,
+        "old_only": 17
+      }
+    }
+  },
+  "distractor_ties_at_fifth_boundary": 1,
+  "excluded_abstentions": 6,
+  "probes": 842,
+  "records": 500,
+  "sha256": "d6f21ea9d60a0d56f34a05b609c79c88a451d2ae03597821ea3d5a9678c3a442",
+  "streams": 72,
+  "streams_with_only_one_probe": 7,
+  "synthetic_order": {
+    "delayed": {
+      "first_pass_delay": 2,
+      "hit_rate": 1.0,
+      "mrr": 0.75,
+      "relapses": 0,
+      "status": "confirmed"
+    },
+    "relapse": {
+      "first_pass_delay": 0,
+      "hit_rate": 1.0,
+      "mrr": 0.75,
+      "relapses": 1,
+      "status": "pending"
+    }
+  },
+  "update_rows": 78
+}

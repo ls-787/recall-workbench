@@ -1,0 +1,23 @@
+{
+  "until_ms": 95,
+  "writes": [
+    {"namespace":"notes","at_ms":0, "seq":1,"op":"upsert","id":"a"},
+    {"namespace":"notes","at_ms":0, "seq":2,"op":"upsert","id":"b"},
+    {"namespace":"notes","at_ms":20,"seq":3,"op":"upsert","id":"a"},
+    {"namespace":"notes","at_ms":22,"seq":4,"op":"delete","id":"b"},
+    {"namespace":"notes","at_ms":24,"seq":5,"op":"upsert","id":"c"},
+    {"namespace":"notes","at_ms":26,"seq":6,"op":"upsert","id":"d"}
+  ],
+  "probes": [
+    {"namespace":"notes","at_ms":10,"kind":"fetch","ids":["a","b"],
+      "seen":[{"id":"a","seq":1},{"id":"b","seq":2}],"through_seq":2},
+    {"namespace":"notes","at_ms":30,"kind":"fetch","ids":["a","b","c"],
+      "seen":[{"id":"a","seq":1},{"id":"b","seq":2},{"id":"c","seq":5}],"through_seq":2},
+    {"namespace":"notes","at_ms":50,"kind":"fetch","ids":["a","c"],
+      "seen":[{"id":"a","seq":3},{"id":"c","seq":5}],"through_seq":6},
+    {"namespace":"notes","at_ms":70,"kind":"topk","ids":["b","c","d"],
+      "seen":[{"id":"c","seq":5}],"through_seq":6},
+    {"namespace":"notes","at_ms":90,"kind":"fetch","ids":["a","b"],
+      "seen":[{"id":"a","seq":1}],"through_seq":6}
+  ]
+}

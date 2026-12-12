@@ -1,0 +1,4 @@
+llama-index-core==0.14.26
+networkx==3.7
+rank-bm25==0.2.2
+numpy==2.5.5

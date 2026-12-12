@@ -1,0 +1,74 @@
+{
+  "dataset_sha256": "d6f21ea9d60a0d56f34a05b609c79c88a451d2ae03597821ea3d5a9678c3a442",
+  "depths": {
+    "10": {
+      "certified": 102,
+      "compared": 470,
+      "uncertain_changed": 236,
+      "uncertain_unchanged": 132,
+      "wrong_certificate": 0
+    },
+    "20": {
+      "certified": 403,
+      "compared": 470,
+      "uncertain_changed": 31,
+      "uncertain_unchanged": 36,
+      "wrong_certificate": 0
+    },
+    "40": {
+      "certified": 467,
+      "compared": 470,
+      "uncertain_changed": 0,
+      "uncertain_unchanged": 3,
+      "wrong_certificate": 0
+    },
+    "5": {
+      "certified": 4,
+      "compared": 470,
+      "uncertain_changed": 355,
+      "uncertain_unchanged": 111,
+      "wrong_certificate": 0
+    }
+  },
+  "quality_at_5": {
+    "compressed": {
+      "any_hit": 451,
+      "complete": 385,
+      "relevant": 765
+    },
+    "first_occurrence": {
+      "any_hit": 451,
+      "complete": 385,
+      "relevant": 765
+    },
+    "full_first_occurrence": {
+      "any_hit": 451,
+      "complete": 385,
+      "relevant": 765
+    },
+    "native_repeated": {
+      "any_hit": 451,
+      "complete": 386,
+      "relevant": 765
+    }
+  },
+  "summary": {
+    "complete_gained": 0,
+    "complete_lost": 1,
+    "compressed_order_disagreements": 0,
+    "extension_requests": 1340,
+    "fixed_35_slots": 32888,
+    "initial_requests": 940,
+    "labeled_sessions": 890,
+    "membership_changed": 31,
+    "original_order_disagreements": 0,
+    "prefix_returned_slots": 29320,
+    "progressive_certified": 466,
+    "progressive_slots": 18100,
+    "progressive_wrong_set": 1,
+    "queries": 470,
+    "repeated_parents": 468,
+    "skipped": 30,
+    "winner_changed": 155
+  }
+}

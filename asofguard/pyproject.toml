@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ls787-asofguard"
+version = "0.2.0"
+description = "Trace future evidence through summaries in historical retrieval runs and measure how much of the recorded hit rate survives."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {file = "LICENSE"}
+authors = [{name = "ls-787"}]
+dependencies = []
+
+[project.urls]
+Source = "https://github.com/ls-787/recall-workbench/tree/main/asofguard"
+Issues = "https://github.com/ls-787/recall-workbench/issues"
+
+[project.scripts]
+asofguard = "asofguard:_entry"
+
+[tool.setuptools]
+py-modules = ["asofguard"]
+
+[tool.setuptools.data-files]
+"share/ls787/asofguard" = ["example*"]

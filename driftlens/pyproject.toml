@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ls787-driftlens"
+version = "0.2.0"
+description = "Separate unavoidable top-k changes from cutoff ties and strict order reversals across two retrieval checkpoints."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {file = "LICENSE"}
+authors = [{name = "ls-787"}]
+dependencies = []
+
+[project.urls]
+Source = "https://github.com/ls-787/recall-workbench/tree/main/driftlens"
+Issues = "https://github.com/ls-787/recall-workbench/issues"
+
+[project.scripts]
+driftlens = "driftlens:_entry"
+
+[tool.setuptools]
+py-modules = ["driftlens"]
+
+[tool.setuptools.data-files]
+"share/ls787/driftlens" = ["example*"]

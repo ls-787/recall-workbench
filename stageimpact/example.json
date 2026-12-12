@@ -1,0 +1,220 @@
+{
+  "snapshot": "desk-12",
+  "k": 2,
+  "factors": [
+    "wide",
+    "rerank"
+  ],
+  "stages": [
+    "search",
+    "handoff",
+    "ranked"
+  ],
+  "queries": [
+    {
+      "id": "move",
+      "relevant": [
+        "booking"
+      ]
+    },
+    {
+      "id": "badge",
+      "relevant": [
+        "card"
+      ]
+    }
+  ],
+  "runs": [
+    {
+      "snapshot": "desk-12",
+      "enabled": [],
+      "traces": [
+        {
+          "id": "move",
+          "stages": {
+            "search": [
+              "memo",
+              "copy",
+              "booking"
+            ],
+            "handoff": [
+              "memo",
+              "copy"
+            ],
+            "ranked": [
+              "memo",
+              "copy"
+            ]
+          },
+          "cost": 3
+        },
+        {
+          "id": "badge",
+          "stages": {
+            "search": [
+              "card",
+              "note",
+              "email"
+            ],
+            "handoff": [
+              "card",
+              "note"
+            ],
+            "ranked": [
+              "card",
+              "note"
+            ]
+          },
+          "cost": 3
+        }
+      ]
+    },
+    {
+      "snapshot": "desk-12",
+      "enabled": [
+        "wide"
+      ],
+      "traces": [
+        {
+          "id": "move",
+          "stages": {
+            "search": [
+              "memo",
+              "copy",
+              "booking"
+            ],
+            "handoff": [
+              "memo",
+              "copy",
+              "booking"
+            ],
+            "ranked": [
+              "memo",
+              "copy",
+              "booking"
+            ]
+          },
+          "cost": 3
+        },
+        {
+          "id": "badge",
+          "stages": {
+            "search": [
+              "card",
+              "note",
+              "email"
+            ],
+            "handoff": [
+              "card",
+              "note",
+              "email"
+            ],
+            "ranked": [
+              "card",
+              "note",
+              "email"
+            ]
+          },
+          "cost": 3
+        }
+      ]
+    },
+    {
+      "snapshot": "desk-12",
+      "enabled": [
+        "rerank"
+      ],
+      "traces": [
+        {
+          "id": "move",
+          "stages": {
+            "search": [
+              "memo",
+              "copy",
+              "booking"
+            ],
+            "handoff": [
+              "memo",
+              "copy"
+            ],
+            "ranked": [
+              "copy",
+              "memo"
+            ]
+          },
+          "cost": 5
+        },
+        {
+          "id": "badge",
+          "stages": {
+            "search": [
+              "card",
+              "note",
+              "email"
+            ],
+            "handoff": [
+              "card",
+              "note"
+            ],
+            "ranked": [
+              "note",
+              "card"
+            ]
+          },
+          "cost": 5
+        }
+      ]
+    },
+    {
+      "snapshot": "desk-12",
+      "enabled": [
+        "wide",
+        "rerank"
+      ],
+      "traces": [
+        {
+          "id": "move",
+          "stages": {
+            "search": [
+              "memo",
+              "copy",
+              "booking"
+            ],
+            "handoff": [
+              "memo",
+              "copy",
+              "booking"
+            ],
+            "ranked": [
+              "booking",
+              "memo",
+              "copy"
+            ]
+          },
+          "cost": 6
+        },
+        {
+          "id": "badge",
+          "stages": {
+            "search": [
+              "card",
+              "note",
+              "email"
+            ],
+            "handoff": [
+              "card",
+              "note",
+              "email"
+            ],
+            "ranked": [
+              "note",
+              "card",
+              "email"
+            ]
+          },
+          "cost": 6
+        }
+      ]
+    }
+  ]
+}

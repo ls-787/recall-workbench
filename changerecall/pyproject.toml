@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ls787-changerecall"
+version = "0.2.0"
+description = "Replay retrieval probes after memory updates to measure when new evidence wins, when old evidence returns and when abstention holds."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {file = "LICENSE"}
+authors = [{name = "ls-787"}]
+dependencies = []
+
+[project.urls]
+Source = "https://github.com/ls-787/recall-workbench/tree/main/changerecall"
+Issues = "https://github.com/ls-787/recall-workbench/issues"
+
+[project.scripts]
+changerecall = "changerecall:_entry"
+
+[tool.setuptools]
+py-modules = ["changerecall"]
+
+[tool.setuptools.data-files]
+"share/ls787/changerecall" = ["example*"]

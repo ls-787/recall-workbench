@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ls787-rrfguard"
+version = "0.2.0"
+description = "Fuse hybrid results with one vote per parent per channel and check if deeper retrieval could change the top k."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {file = "LICENSE"}
+authors = [{name = "ls-787"}]
+dependencies = []
+
+[project.urls]
+Source = "https://github.com/ls-787/recall-workbench/tree/main/rrfguard"
+Issues = "https://github.com/ls-787/recall-workbench/issues"
+
+[project.scripts]
+rrfguard = "rrfguard:_entry"
+
+[tool.setuptools]
+py-modules = ["rrfguard"]
+
+[tool.setuptools.data-files]
+"share/ls787/rrfguard" = ["example*"]

@@ -1,0 +1,4 @@
+langchain-classic==1.1.0
+langchain-core==1.9.4
+numpy==2.5.5
+rank-bm25==0.2.2

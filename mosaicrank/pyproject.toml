@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ls787-mosaicrank"
+version = "0.2.0"
+description = "Keep the first hit and promote overlooked query facets and sources with a hard limit on adjacent rank swaps."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {file = "LICENSE"}
+authors = [{name = "ls-787"}]
+dependencies = []
+
+[project.urls]
+Source = "https://github.com/ls-787/recall-workbench/tree/main/mosaicrank"
+Issues = "https://github.com/ls-787/recall-workbench/issues"
+
+[project.scripts]
+mosaicrank = "mosaicrank:_entry"
+
+[tool.setuptools]
+py-modules = ["mosaicrank"]
+
+[tool.setuptools.data-files]
+"share/ls787/mosaicrank" = ["example*"]

@@ -1,0 +1,63 @@
+{
+  "k": 2,
+  "confirm": 2,
+  "streams": [
+    {
+      "id": "desk",
+      "initial": [
+        "seat-a"
+      ],
+      "changes": [
+        {
+          "id": "move",
+          "at": 10,
+          "current": [
+            "seat-b"
+          ]
+        },
+        {
+          "id": "withdraw",
+          "at": 30,
+          "current": []
+        },
+        {
+          "id": "restore",
+          "at": 40,
+          "current": [
+            "seat-a"
+          ]
+        }
+      ],
+      "probes": [
+        {
+          "id": "p1",
+          "at": 11
+        },
+        {
+          "id": "p2",
+          "at": 14
+        },
+        {
+          "id": "p3",
+          "at": 16
+        },
+        {
+          "id": "p4",
+          "at": 24
+        },
+        {
+          "id": "p5",
+          "at": 30
+        },
+        {
+          "id": "p6",
+          "at": 32
+        },
+        {
+          "id": "p7",
+          "at": 33
+        }
+      ]
+    }
+  ]
+}

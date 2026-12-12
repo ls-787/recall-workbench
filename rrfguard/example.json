@@ -1,0 +1,27 @@
+{
+  "k": 1,
+  "constant": 10,
+  "channels": [
+    {
+      "name": "keyword",
+      "weight": 1,
+      "ids": [
+        "memo",
+        "memo",
+        "memo",
+        "calendar",
+        "ticket"
+      ],
+      "complete": false
+    },
+    {
+      "name": "vector",
+      "weight": 1,
+      "ids": [
+        "ticket",
+        "calendar"
+      ],
+      "complete": false
+    }
+  ]
+}

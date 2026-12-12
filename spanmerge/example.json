@@ -1,0 +1,45 @@
+{
+  "sources": [
+    {
+      "source": "desk",
+      "revision": "v1",
+      "text": "Mira works at desk B-17. Seat opens at nine."
+    },
+    {
+      "source": "desk",
+      "revision": "v2",
+      "text": "Mira works at desk B-19. Seat opens at nine."
+    }
+  ],
+  "chunks": [
+    {
+      "id": "opening",
+      "source": "desk",
+      "revision": "v1",
+      "text": "desk B-17. Seat opens at nine.",
+      "start": 14
+    },
+    {
+      "id": "new",
+      "source": "desk",
+      "revision": "v2",
+      "text": "Mira works at desk B-19.",
+      "start": 0
+    },
+    {
+      "id": "old",
+      "source": "desk",
+      "revision": "v1",
+      "text": "Mira works at desk B-17.",
+      "start": 1
+    },
+    {
+      "id": "pending",
+      "source": "badge",
+      "revision": "draft",
+      "text": "Badge required."
+    }
+  ],
+  "threshold": 0.7,
+  "width": 3
+}

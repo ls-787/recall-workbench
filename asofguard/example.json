@@ -1,0 +1,17 @@
+{
+  "k": 2,
+  "documents": {
+    "digest": {"event_at": "2025-03-05T08:00:00Z", "known_at": "2025-03-05T08:10:00Z", "sources": ["card"]},
+    "card": {"event_at": "2025-03-05T08:00:00Z", "known_at": "2025-03-05T08:10:00Z", "sources": ["correction"]},
+    "correction": {"event_at": "2025-03-05T11:00:00Z", "known_at": "2025-03-05T11:05:00Z", "sources": []},
+    "batch": {"event_at": "2025-03-05T07:00:00Z", "known_at": "2025-03-05T10:15:00Z", "sources": []},
+    "note": {"event_at": "2025-03-05T08:00:00Z", "known_at": "2025-03-05T08:00:00Z", "sources": []},
+    "roster": {"event_at": "2025-03-05T08:30:00Z", "known_at": "2025-03-05T09:00:00Z", "sources": []},
+    "copy": {"event_at": "2025-03-05T08:00:00Z", "known_at": null, "sources": ["note"]}
+  },
+  "queries": [
+    {"id": "desk-at-nine", "as_of": "2025-03-05T09:00:00Z", "ranked": ["digest", "batch", "note", "roster"], "relevant": ["digest", "roster"]},
+    {"id": "desk-at-noon", "as_of": "2025-03-05T12:00:00Z", "ranked": ["digest", "batch", "note", "roster"], "relevant": ["digest", "roster"]},
+    {"id": "other-floor", "as_of": "2025-03-05T09:00:00Z", "ranked": ["copy", "note"]}
+  ]
+}

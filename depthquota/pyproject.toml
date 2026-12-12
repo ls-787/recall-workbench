@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ls787-depthquota"
+version = "0.2.0"
+description = "Set per-retriever fetch depths from labeled traces. Count overlapping evidence once and check the frozen plan on held-out queries."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {file = "LICENSE"}
+authors = [{name = "ls-787"}]
+dependencies = []
+
+[project.urls]
+Source = "https://github.com/ls-787/recall-workbench/tree/main/depthquota"
+Issues = "https://github.com/ls-787/recall-workbench/issues"
+
+[project.scripts]
+depthquota = "depthquota:_entry"
+
+[tool.setuptools]
+py-modules = ["depthquota"]
+
+[tool.setuptools.data-files]
+"share/ls787/depthquota" = ["example*"]

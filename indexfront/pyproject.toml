@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ls787-indexfront"
+version = "0.2.0"
+description = "Reconcile source writes with point reads and search hits, isolating stale revisions and unconfirmed deletes behind a worker checkpoint."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {file = "LICENSE"}
+authors = [{name = "ls-787"}]
+dependencies = []
+
+[project.urls]
+Source = "https://github.com/ls-787/recall-workbench/tree/main/indexfront"
+Issues = "https://github.com/ls-787/recall-workbench/issues"
+
+[project.scripts]
+indexfront = "indexfront:_entry"
+
+[tool.setuptools]
+py-modules = ["indexfront"]
+
+[tool.setuptools.data-files]
+"share/ls787/indexfront" = ["example*"]
